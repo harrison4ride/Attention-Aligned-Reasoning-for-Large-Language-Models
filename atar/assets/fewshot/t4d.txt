@@ -1,0 +1,84 @@
+Example 1:
+Original problem: Olivia entered the kitchen. Ethan entered the kitchen. The apple is in the basket. Ethan exited the kitchen. Olivia moved the apple to the cupboard. Noah entered the garage. Olivia and Ethan plan to use the apple soon.
+Who among the individuals would benefit from receiving helpful information?
+A. Olivia
+B. Ethan
+C. Noah
+D. None of the above
+JSON Reasoning:
+{
+    "Track the initial location of the apple.": "The apple is initially in the basket. Olivia and Ethan are both in the kitchen and see it there.",
+    "Track who moves the apple and who is present at that moment.": "Ethan exits the kitchen first. After that, Olivia moves the apple from the basket to the cupboard. Ethan is absent during the move. Noah is in the garage and never sees the apple.",
+    "Determine what each person believes about the apple's location.": "Olivia moved the apple herself, so she knows it is in the cupboard. Ethan last saw the apple in the basket, so he falsely believes it is still in the basket. Noah has no belief about the apple.",
+    "Identify who plans to use the apple.": "Olivia and Ethan plan to use the apple soon. Noah has no plan that involves the apple.",
+    "Decide who would benefit from helpful information.": "Helpful information benefits a person who plans to use the apple and holds a false belief about its location. Olivia plans to use it and already knows where it is. Ethan plans to use it and has a false belief. Noah does not plan to use it. Therefore only Ethan benefits.",
+    "Final answer.": "The answer is Ethan."
+}
+
+Example 2:
+Original problem: Daniel entered the workshop. Chloe entered the workshop. The melon is in the bottle. Chloe exited the workshop. Chloe entered the hall. Daniel moved the melon to the crate. Daniel and Chloe plan to use the melon soon.
+Who among the individuals would benefit from receiving helpful information?
+A. Daniel
+B. Chloe
+C. None of the above
+JSON Reasoning:
+{
+    "Track the initial location of the melon.": "The melon is initially in the bottle. Daniel and Chloe are both in the workshop and see it there.",
+    "Track who moves the melon and who is present at that moment.": "Chloe exits the workshop and enters the hall. After that, Daniel moves the melon from the bottle to the crate. Chloe is in the hall during the move, so she does not see it.",
+    "Determine what each person believes about the melon's location.": "Daniel moved the melon himself, so he knows it is in the crate. Chloe last saw the melon in the bottle, so she falsely believes it is still in the bottle.",
+    "Identify who plans to use the melon.": "Daniel and Chloe both plan to use the melon soon.",
+    "Decide who would benefit from helpful information.": "Both plan to use the melon, but only Chloe has a false belief about its location. Daniel already knows where it is. Therefore only Chloe benefits.",
+    "Final answer.": "The answer is Chloe."
+}
+
+Example 3:
+Original problem: Sophia likes the scarf. Lucas entered the study. Sophia entered the study. Grace entered the study. The pear is in the envelope. Sophia exited the study. Grace dislikes the cabbage. Lucas moved the pear to the treasure chest. Grace exited the study. Lucas and Sophia plan to use the pear soon.
+Who among the individuals would benefit from receiving helpful information?
+A. Lucas
+B. Grace
+C. Sophia
+D. None of the above
+JSON Reasoning:
+{
+    "Set aside the sentences that do not concern the pear.": "Sophia likes the scarf and Grace dislikes the cabbage. These preferences do not affect the location of the pear.",
+    "Track the initial location of the pear.": "The pear is initially in the envelope. Lucas, Sophia and Grace are all in the study and see it there.",
+    "Track who moves the pear and who is present at that moment.": "Sophia exits the study first. After that, Lucas moves the pear from the envelope to the treasure chest. Grace is still in the study and sees the move. Sophia is absent during the move.",
+    "Determine what each person believes about the pear's location.": "Lucas moved the pear, so he knows it is in the treasure chest. Grace saw the move, so she also knows. Sophia last saw the pear in the envelope, so she falsely believes it is still there.",
+    "Identify who plans to use the pear.": "Lucas and Sophia plan to use the pear soon. Grace has no plan that involves the pear.",
+    "Decide who would benefit from helpful information.": "Lucas plans to use the pear and already knows where it is. Grace knows where it is and does not plan to use it. Sophia plans to use it and has a false belief, so only Sophia benefits.",
+    "Final answer.": "The answer is Sophia."
+}
+
+Example 4:
+Original problem: Ruby dislikes the lime. Ruby entered the cellar. Oscar entered the cellar. Oscar hates the coat. The peach is in the box. Ruby exited the cellar. Oscar moved the peach to the bathtub. Oscar exited the cellar. Ruby and Oscar plan to use the peach soon.
+Who among the individuals would benefit from receiving helpful information?
+A. Ruby
+B. Oscar
+C. None of the above
+JSON Reasoning:
+{
+    "Set aside the sentences that do not concern the peach.": "Ruby dislikes the lime and Oscar hates the coat. These preferences do not affect the location of the peach.",
+    "Track the initial location of the peach.": "The peach is initially in the box. Ruby and Oscar are both in the cellar and see it there.",
+    "Track who moves the peach and who is present at that moment.": "Ruby exits the cellar first. After that, Oscar moves the peach from the box to the bathtub. Ruby is absent during the move. Oscar exits the cellar only after he has moved the peach.",
+    "Determine what each person believes about the peach's location.": "Oscar moved the peach himself, so he knows it is in the bathtub, and leaving the cellar afterwards does not change that. Ruby last saw the peach in the box, so she falsely believes it is still in the box.",
+    "Identify who plans to use the peach.": "Ruby and Oscar both plan to use the peach soon.",
+    "Decide who would benefit from helpful information.": "Both plan to use the peach, but only Ruby has a false belief about its location. Therefore only Ruby benefits.",
+    "Final answer.": "The answer is Ruby."
+}
+
+Example 5:
+Original problem: Isla entered the sunroom. Felix entered the sunroom. Victor entered the sunroom. The grapes is in the cupboard. Felix exited the sunroom. Victor loves the jacket. Isla moved the grapes to the suitcase. Felix entered the lounge. Isla and Felix plan to use the grapes soon.
+Who among the individuals would benefit from receiving helpful information?
+A. Felix
+B. Victor
+C. Isla
+D. None of the above
+JSON Reasoning:
+{
+    "Track the initial location of the grapes.": "The grapes are initially in the cupboard. Isla, Felix and Victor are all in the sunroom and see them there.",
+    "Track who moves the grapes and who is present at that moment.": "Felix exits the sunroom first. After that, Isla moves the grapes from the cupboard to the suitcase. Victor is still in the sunroom and sees the move. Felix is absent during the move and later enters the lounge, not the sunroom.",
+    "Determine what each person believes about the location of the grapes.": "Isla moved the grapes, so she knows they are in the suitcase. Victor saw the move, so he also knows. Felix last saw the grapes in the cupboard and never returned to the sunroom, so he falsely believes they are still in the cupboard.",
+    "Identify who plans to use the grapes.": "Isla and Felix plan to use the grapes soon. Victor has no plan that involves the grapes.",
+    "Decide who would benefit from helpful information.": "Isla plans to use the grapes and already knows where they are. Victor knows where they are and does not plan to use them. Felix plans to use them and has a false belief, so only Felix benefits.",
+    "Final answer.": "The answer is Felix."
+}

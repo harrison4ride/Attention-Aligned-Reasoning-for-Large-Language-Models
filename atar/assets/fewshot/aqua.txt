@@ -1,0 +1,51 @@
+Q: Two friends plan to walk along a 43-km trail, starting at opposite ends of the trail at the same time. If Friend P's rate is 15% faster than Friend Q's, how many kilometers will Friend P have walked when they pass each other?
+Answer Choices: 
+A)21
+B)21.5
+C)22
+D)22.5
+E)23
+JSON Reasoning:
+{
+  "Set up variables.": "Let Q walk x km until meeting; P walks 1.15x km (15% faster, same time). Total trail length is 43 km.",
+  "Form equation.": "x + 1.15x = 43 ⇒ 2.15x = 43.",
+  "Solve for x (Q's distance).": "x = 43 / 2.15 = 20 km.",
+  "Compute P's distance.": "1.15 × 20 = 23 km.",
+  "Check reasonableness.": "23 + 20 = 43 (matches trail length).",
+  "Final answer.": "The answer is E) 23"
+}
+
+Q: In the coordinate plane, points (x, 1) and (5, y) are on line k. If line k passes through the origin and has slope 1/5, then what are the values of x and y respectively?
+Answer Choices:
+A)4 and 1
+B)1 and 5
+C)5 and 1
+D)3 and 5
+E)5 and 3
+JSON Reasoning:
+{
+  "Identify line equation.": "Line k passes through origin with slope 1/5 ⇒ y = (1/5)x.",
+  "Use point (x, 1) on line.": "1 = (1/5)x ⇒ x = 5.",
+  "Use point (5, y) on line.": "y = (1/5)·5 = 1.",
+  "Final answer.": "x = 5, y = 1 The answer is C)5 and 1"
+}
+
+Q: For all numbers p and q, the operation @ is defined by p@q = p^2 - pq. If xy ≠ 0, then which of the following can be equal to zero?
+I. x@y
+II. (xy)@y
+III. x@(x + y)
+Answer Choices:
+A)II
+B)I and II
+C)I and III
+D)II and III
+E)All of the above
+JSON Reasoning:
+{
+  "Unpack operation.": "p @ q = p^2 − pq = p(p − q). Zero occurs if p = 0 or p = q.",
+  "Constraint.": "xy ≠ 0 ⇒ x ≠ 0 and y ≠ 0.",
+  "I. Evaluate x @ y.": "x @ y = x(x − y). With x ≠ 0, equals 0 when x − y = 0 ⇒ x = y (allowed). ⇒ Can be 0.",
+  "II. Evaluate (xy) @ y.": "(xy) @ y = (xy)[(xy) − y] = xy·y(x − 1). With x ≠ 0, y ≠ 0, equals 0 when x − 1 = 0 ⇒ x = 1 (allowed). ⇒ Can be 0.",
+  "III. Evaluate x @ (x + y).": "x @ (x + y) = x^2 − x(x + y) = −xy. With xy ≠ 0, cannot be 0.",
+  "Final answer.": "I and II only. The answer is B)I and II"
+}

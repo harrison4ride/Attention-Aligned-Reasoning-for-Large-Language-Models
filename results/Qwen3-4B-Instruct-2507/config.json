@@ -1,0 +1,13 @@
+{
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "quantization": "none",
+  "dtype": "bfloat16",
+  "limit": null,
+  "steering": {
+    "base_strength": 1.98,
+    "min_strength": 1.1,
+    "max_strength": 5.0,
+    "plan_strength": null
+  },
+  "command": "python -m atar.run --model Qwen/Qwen3-4B-Instruct-2507 --task all"
+}

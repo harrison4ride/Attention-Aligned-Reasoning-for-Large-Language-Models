@@ -1,0 +1,58 @@
+Q: Do hamsters provide food for any animals?
+JSON Reasoning:
+{
+  "Understand what is being asked.": "The question asks if there are any animals that eat hamsters.",
+  "Consider the role of hamsters in food chains.": "Hamsters are small rodents and are prey animals in the wild.",
+  "Identify potential predators.": "Many carnivorous or omnivorous animals, such as snakes, birds of prey, wild cats, and some larger mammals, may eat hamsters.",
+  "Assess common knowledge.": "It is commonly known that hamsters can be eaten by various predators both in the wild and sometimes by pets like cats or ferrets.",
+  "Final answer.": "Yes"
+}
+
+Q: Could Brooke Shields succeed at University of Pennsylvania?
+JSON Reasoning:
+{
+  "Understand the question.": "The question is whether Brooke Shields could be successful at the University of Pennsylvania.",
+  "Consider Brooke Shields' background.": "Brooke Shields is a successful actress and model who also graduated from Princeton University, an Ivy League school with a strong academic reputation.",
+  "Evaluate academic capability.": "Successfully completing a degree at Princeton suggests strong academic ability and discipline.",
+  "Compare universities.": "The University of Pennsylvania is also an Ivy League school with similar academic rigor to Princeton.",
+  "Infer likelihood of success.": "Given her prior Ivy League success, it is reasonable to believe she could also succeed at Penn.",
+  "Final answer.": "Yes"
+}
+
+Q: Yes or no: Hydrogen's atomic number squared exceeds number of Spice Girls?
+JSON Reasoning:
+{
+  "Find hydrogen's atomic number.": "Hydrogen's atomic number is 1.",
+  "Square the atomic number.": "1 squared is 1.",
+  "Determine number of Spice Girls.": "There are 5 Spice Girls.",
+  "Compare the two numbers.": "1 is less than 5.",
+  "Final answer.": "No"
+}
+
+Q: Yes or no: Is it common to see frost during some college commencements?
+JSON Reasoning:
+{
+  "Determine when college commencements take place.": "College commencement ceremonies can happen in December, May, and June.",
+  "Check whether any of these months is cold enough for frost.": "December is in the winter, so there can be frost in December.",
+  "Conclude whether frost is common at some commencements.": "Commencements held in December can have frost, so frost is common during some commencements.",
+  "Final answer.": "Yes"
+}
+
+Q: Yes or no: Could a llama birth twice during War in Vietnam (1945-46)?
+JSON Reasoning:
+{
+  "Find the length of the War in Vietnam (1945-46).": "The War in Vietnam (1945-46) lasted about 6 months.",
+  "Find the gestation period of a llama.": "The gestation period of a llama is about 11 months.",
+  "Compute the time needed for two births.": "Two births need two gestation periods, which is about 22 months. Even one gestation period of 11 months is longer than 6 months.",
+  "Compare the two durations.": "22 months is much longer than 6 months, so a llama could not give birth twice during the war.",
+  "Final answer.": "No"
+}
+
+Q: Yes or no: Would a pear sink in water?
+JSON Reasoning:
+{
+  "Find the density of a pear.": "The density of a pear is about 0.6 g/cm^3.",
+  "Recall the density of water.": "The density of water is 1 g/cm^3.",
+  "Apply the rule for floating and sinking.": "Objects that are less dense than water float. 0.6 g/cm^3 is less than 1 g/cm^3, so a pear floats.",
+  "Final answer.": "No"
+}

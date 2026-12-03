@@ -1,0 +1,36 @@
+Original problem: Find the domain of the expression $\frac{\sqrt{x-2}}{\sqrt{5-x}}$.
+JSON Reasoning:
+{
+    "Identify the conditions that the expression must satisfy.": "Each square root needs a non-negative argument, and the denominator must not be zero.",
+    "Solve the condition for the numerator.": "$x - 2 \\ge 0$ gives $x \\ge 2$.",
+    "Solve the conditions for the denominator.": "$5 - x \\ge 0$ gives $x \\le 5$. The denominator $\\sqrt{5-x}$ must also be nonzero, so $5 - x > 0$, which gives $x < 5$.",
+    "Combine the conditions.": "Both $x \\ge 2$ and $x < 5$ must hold, so the domain is the interval $[2,5)$.",
+    "Final answer.": "[2,5)"
+}
+
+Original problem: If $\det \mathbf{A} = 2$ and $\det \mathbf{B} = 12,$ then find $\det (\mathbf{A} \mathbf{B}).$
+JSON Reasoning:
+{
+    "Recall the rule for the determinant of a product.": "For square matrices of the same size, $\\det(\\mathbf{A}\\mathbf{B}) = (\\det \\mathbf{A})(\\det \\mathbf{B})$.",
+    "Substitute the given values.": "$(\\det \\mathbf{A})(\\det \\mathbf{B}) = 2 \\cdot 12 = 24$.",
+    "Final answer.": "24"
+}
+
+Original problem: Terrell usually lifts two 20-pound weights 12 times. If he uses two 15-pound weights instead, how many times must Terrell lift them in order to lift the same total weight?
+JSON Reasoning:
+{
+    "Compute the total weight Terrell usually lifts.": "Two 20-pound weights lifted 12 times give $2 \\cdot 20 \\cdot 12 = 480$ pounds.",
+    "Express the total weight with the 15-pound weights.": "Two 15-pound weights lifted $n$ times give $2 \\cdot 15 \\cdot n = 30n$ pounds.",
+    "Set the two totals equal and solve for $n$.": "$30n = 480$, so $n = 480 / 30 = 16$.",
+    "Check the result.": "$2 \\cdot 15 \\cdot 16 = 480$, which matches the usual total.",
+    "Final answer.": "16"
+}
+
+Original problem: If the system of equations \begin{align*} 6x-4y&=a,\\ 6y-9x &=b. \end{align*} has a solution $(x, y)$ where $x$ and $y$ are both nonzero, find $\frac{a}{b},$ assuming $b$ is nonzero.
+JSON Reasoning:
+{
+    "Relate the left-hand sides of the two equations.": "Multiply the first equation $6x - 4y = a$ by $-\\frac{3}{2}$. This gives $-9x + 6y = -\\frac{3}{2}a$, which is $6y - 9x = -\\frac{3}{2}a$.",
+    "Compare with the second equation.": "The second equation states $6y - 9x = b$. Both right-hand sides equal $6y - 9x$, so $b = -\\frac{3}{2}a$.",
+    "Solve for the ratio.": "$\\frac{a}{b} = \\frac{a}{-\\frac{3}{2}a} = -\\frac{2}{3}$. The division is valid because $b$ is nonzero, which also makes $a$ nonzero.",
+    "Final answer.": "-\\frac{2}{3}"
+}

@@ -1,0 +1,13 @@
+{
+  "model": "meta-llama/Llama-3.2-3B-Instruct",
+  "quantization": "none",
+  "dtype": "bfloat16",
+  "limit": null,
+  "steering": {
+    "base_strength": 1.98,
+    "min_strength": 1.1,
+    "max_strength": 5.0,
+    "plan_strength": null
+  },
+  "command": "python -m atar.run --model meta-llama/Llama-3.2-3B-Instruct --task all"
+}

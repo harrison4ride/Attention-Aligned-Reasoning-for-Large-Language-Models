@@ -1,0 +1,282 @@
+{
+  "Qwen3-30B-A3B-Instruct-2507": {
+    "aqua": {
+      "accuracy": 88.58267716535433,
+      "n": 254,
+      "expected": 254,
+      "no_answer": 4,
+      "truncated": 5,
+      "forced": 31,
+      "new_tokens": 532.1929133858267
+    },
+    "bbh": {
+      "accuracy": 82.78388278388279,
+      "n": 1365,
+      "expected": 1365,
+      "no_answer": 16,
+      "truncated": 13,
+      "forced": 29,
+      "new_tokens": 417.35018315018317
+    },
+    "gsm8k": {
+      "accuracy": 95.83017437452615,
+      "n": 1319,
+      "expected": 1319,
+      "no_answer": 0,
+      "truncated": 0,
+      "forced": 1,
+      "new_tokens": 201.91660348749053
+    },
+    "math500": {
+      "accuracy": 90.0,
+      "n": 500,
+      "expected": 500,
+      "no_answer": 0,
+      "truncated": 0,
+      "forced": 57,
+      "new_tokens": 764.714
+    },
+    "strategyqa": {
+      "accuracy": 80.56768558951966,
+      "n": 2290,
+      "expected": 2290,
+      "no_answer": 0,
+      "truncated": 0,
+      "forced": 6,
+      "new_tokens": 305.8510917030568
+    },
+    "t4d": {
+      "accuracy": 99.64539007092199,
+      "n": 564,
+      "expected": 564,
+      "no_answer": 0,
+      "truncated": 0,
+      "forced": 6,
+      "new_tokens": 389.22340425531917
+    }
+  },
+  "Qwen3-4B-Instruct-2507": {
+    "aqua": {
+      "accuracy": 85.43307086614173,
+      "n": 254,
+      "expected": 254,
+      "no_answer": 15,
+      "truncated": 15,
+      "forced": 29,
+      "new_tokens": 551.2401574803149
+    },
+    "bbh": {
+      "accuracy": 76.11721611721612,
+      "n": 1365,
+      "expected": 1365,
+      "no_answer": 20,
+      "truncated": 15,
+      "forced": 164,
+      "new_tokens": 517.610989010989
+    },
+    "gsm8k": {
+      "accuracy": 93.4040940106141,
+      "n": 1319,
+      "expected": 1319,
+      "no_answer": 2,
+      "truncated": 2,
+      "forced": 10,
+      "new_tokens": 203.75587566338135
+    },
+    "math500": {
+      "accuracy": 86.8,
+      "n": 500,
+      "expected": 500,
+      "no_answer": 0,
+      "truncated": 1,
+      "forced": 53,
+      "new_tokens": 716.342
+    },
+    "strategyqa": {
+      "accuracy": 71.57205240174673,
+      "n": 2290,
+      "expected": 2290,
+      "no_answer": 8,
+      "truncated": 0,
+      "forced": 361,
+      "new_tokens": 298.46200873362443
+    },
+    "t4d": {
+      "accuracy": 94.8581560283688,
+      "n": 564,
+      "expected": 564,
+      "no_answer": 1,
+      "truncated": 0,
+      "forced": 0,
+      "new_tokens": 351.06205673758865
+    }
+  },
+  "Llama-3.1-8B-Instruct": {
+    "aqua": {
+      "accuracy": 60.62992125984252,
+      "n": 254,
+      "expected": 254,
+      "no_answer": 24,
+      "truncated": 6,
+      "forced": 32,
+      "new_tokens": 423.5275590551181
+    },
+    "bbh": {
+      "accuracy": 58.53479853479853,
+      "n": 1365,
+      "expected": 1365,
+      "no_answer": 106,
+      "truncated": 2,
+      "forced": 365,
+      "new_tokens": 373.9919413919414
+    },
+    "gsm8k": {
+      "accuracy": 83.62395754359363,
+      "n": 1319,
+      "expected": 1319,
+      "no_answer": 0,
+      "truncated": 1,
+      "forced": 23,
+      "new_tokens": 170.8347232752085
+    },
+    "math500": {
+      "accuracy": 48.4,
+      "n": 500,
+      "expected": 500,
+      "no_answer": 1,
+      "truncated": 6,
+      "forced": 198,
+      "new_tokens": 608.966
+    },
+    "strategyqa": {
+      "accuracy": 69.25764192139738,
+      "n": 2290,
+      "expected": 2290,
+      "no_answer": 122,
+      "truncated": 1,
+      "forced": 528,
+      "new_tokens": 314.5812227074236
+    },
+    "t4d": {
+      "accuracy": 88.29787234042553,
+      "n": 564,
+      "expected": 564,
+      "no_answer": 40,
+      "truncated": 0,
+      "forced": 0,
+      "new_tokens": 299.0336879432624
+    }
+  },
+  "Phi-4-mini-instruct": {
+    "aqua": {
+      "accuracy": 65.35433070866142,
+      "n": 254,
+      "expected": 254,
+      "no_answer": 38,
+      "truncated": 1,
+      "forced": 14,
+      "new_tokens": 298.04330708661416
+    },
+    "bbh": {
+      "accuracy": 62.417582417582416,
+      "n": 1365,
+      "expected": 1365,
+      "no_answer": 42,
+      "truncated": 0,
+      "forced": 140,
+      "new_tokens": 245.68058608058607
+    },
+    "gsm8k": {
+      "accuracy": 86.88400303260046,
+      "n": 1319,
+      "expected": 1319,
+      "no_answer": 3,
+      "truncated": 1,
+      "forced": 8,
+      "new_tokens": 152.1789234268385
+    },
+    "math500": {
+      "accuracy": 47.2,
+      "n": 500,
+      "expected": 500,
+      "no_answer": 0,
+      "truncated": 3,
+      "forced": 43,
+      "new_tokens": 362.714
+    },
+    "strategyqa": {
+      "accuracy": 67.7292576419214,
+      "n": 2290,
+      "expected": 2290,
+      "no_answer": 81,
+      "truncated": 0,
+      "forced": 3,
+      "new_tokens": 158.51659388646289
+    },
+    "t4d": {
+      "accuracy": 72.69503546099291,
+      "n": 564,
+      "expected": 564,
+      "no_answer": 63,
+      "truncated": 0,
+      "forced": 51,
+      "new_tokens": 336.01418439716315
+    }
+  },
+  "Llama-3.2-3B-Instruct": {
+    "aqua": {
+      "accuracy": 54.724409448818896,
+      "n": 254,
+      "expected": 254,
+      "no_answer": 30,
+      "truncated": 5,
+      "forced": 93,
+      "new_tokens": 597.5669291338583
+    },
+    "bbh": {
+      "accuracy": 50.91575091575091,
+      "n": 1365,
+      "expected": 1365,
+      "no_answer": 26,
+      "truncated": 3,
+      "forced": 103,
+      "new_tokens": 306.95018315018314
+    },
+    "gsm8k": {
+      "accuracy": 73.69219105382865,
+      "n": 1319,
+      "expected": 1319,
+      "no_answer": 7,
+      "truncated": 2,
+      "forced": 36,
+      "new_tokens": 187.54056103108417
+    },
+    "math500": {
+      "accuracy": 43.0,
+      "n": 500,
+      "expected": 500,
+      "no_answer": 1,
+      "truncated": 2,
+      "forced": 107,
+      "new_tokens": 523.656
+    },
+    "strategyqa": {
+      "accuracy": 67.37991266375546,
+      "n": 2290,
+      "expected": 2290,
+      "no_answer": 41,
+      "truncated": 0,
+      "forced": 46,
+      "new_tokens": 263.76724890829695
+    },
+    "t4d": {
+      "accuracy": 68.79432624113475,
+      "n": 564,
+      "expected": 564,
+      "no_answer": 13,
+      "truncated": 0,
+      "forced": 1,
+      "new_tokens": 271.6914893617021
+    }
+  }
+}
